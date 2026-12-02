@@ -1,0 +1,13 @@
+{
+  "allowed": [
+    "loose outlet",
+    "drip under sink",
+    "cracked tile",
+    "sticky door"
+  ],
+  "picked": [
+    "loose outlet",
+    "drip under sink",
+    "cracked tile"
+  ]
+}
